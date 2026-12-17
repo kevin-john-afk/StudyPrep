@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="title desc">
+  <title id="title">StudyPrep materials screen wireframe</title>
+  <desc id="desc">Low-fidelity portrait wireframe for My Materials library and manual note creation.</desc>
+  <defs><style>.bg{fill:#faf8fd}.phone{fill:#fff;stroke:#bba9d3;stroke-width:2;rx:28}.bar{fill:#5b37c8}.head{font:700 20px system-ui,sans-serif;fill:#281940}.sub{font:13px system-ui,sans-serif;fill:#756981}.label{font:700 12px system-ui,sans-serif;fill:#48365e}.button{fill:#f0eafb;stroke:#d9cde8;stroke-width:1.2;rx:12}.primary{fill:#5b37c8;stroke:#5b37c8}.white{font:700 12px system-ui,sans-serif;fill:#fff}.text{font:12px system-ui,sans-serif;fill:#564a65}.input{fill:#fff;stroke:#d8cce7;stroke-width:1.2;rx:8}.divider{stroke:#eee7f4;stroke-width:1}</style></defs>
+  <rect class="bg" width="900" height="610" rx="18"/>
+  <text class="head" x="36" y="42">Low-fidelity wireframe · materials and manual entry</text>
+  <rect class="phone" x="36" y="72" width="350" height="500"/>
+  <path class="bar" d="M36 100 Q36 72 64 72 H358 Q386 72 386 100 V138 H36 Z"/>
+  <text class="white" x="70" y="115" style="font-size:18px">My materials</text>
+  <text class="head" x="60" y="176">Create study material</text>
+  <text class="sub" x="60" y="198">Saved on this device first</text>
+  <rect class="button" x="60" y="217" width="302" height="55"/>
+  <text class="label" x="76" y="240">Account and AI options</text>
+  <text class="sub" x="76" y="258">See what's shared and what stays private</text>
+  <rect class="primary" x="60" y="288" width="92" height="42" rx="10"/><text class="white" x="90" y="314">+ Quiz</text>
+  <rect class="primary" x="165" y="288" width="92" height="42" rx="10"/><text class="white" x="192" y="314">+ Cards</text>
+  <rect class="primary" x="270" y="288" width="92" height="42" rx="10"/><text class="white" x="299" y="314">+ Notes</text>
+  <rect class="button" x="60" y="342" width="302" height="42"/><text class="label" x="105" y="368">Import PDF / Word / PowerPoint / picture</text>
+  <line class="divider" x1="60" y1="401" x2="362" y2="401"/>
+  <text class="head" x="60" y="430">Your collection</text>
+  <rect class="button" x="60" y="445" width="302" height="56"/>
+  <text class="label" x="78" y="469">NOTES / REVIEWER</text><text class="text" x="78" y="489">Equipment handover</text>
+  <rect class="phone" x="506" y="72" width="350" height="500"/>
+  <path class="bar" d="M506 100 Q506 72 534 72 H828 Q856 72 856 100 V138 H506 Z"/>
+  <text class="white" x="540" y="115" style="font-size:18px">New notes</text>
+  <text class="head" x="530" y="177">Create a material</text>
+  <text class="label" x="530" y="213">Title</text>
+  <rect class="input" x="530" y="223" width="302" height="42"/><text class="sub" x="545" y="249">Give it a name</text>
+  <text class="label" x="530" y="294">Notes / reviewer</text>
+  <rect class="input" x="530" y="304" width="302" height="130"/><text class="sub" x="545" y="332">Write your study notes here…</text>
+  <rect class="primary" x="530" y="455" width="302" height="48" rx="12"/><text class="white" x="643" y="484">Save material</text>
+  <text class="sub" x="530" y="530">Saved here; online copy if you connect an account.</text>
+</svg>

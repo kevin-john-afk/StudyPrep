@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620" role="img" aria-labelledby="title desc">
+  <title id="title">StudyPrep system architecture</title>
+  <desc id="desc">The app reads files and pictures on the device, stores study materials locally, and can sync them to an account. An Express API checks account requests and can send only user-selected, approved text to Gemini.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#5a37c8"/></marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#208264"/></marker>
+    <style>
+      .bg{fill:#faf8fd}.box{fill:#fff;stroke:#d9cdea;stroke-width:2;rx:18}.client{fill:#f3edfd;stroke:#7957d5}.api{fill:#eef6fa;stroke:#3c7b8b}.db{fill:#eef8f2;stroke:#3c956e}.provider{fill:#fff5e9;stroke:#c58337}.title{font:700 25px system-ui,sans-serif;fill:#26163e}.head{font:700 18px system-ui,sans-serif;fill:#2e1e48}.text{font:14px system-ui,sans-serif;fill:#4f4260}.small{font:12px system-ui,sans-serif;fill:#6c6079}.arrow{stroke:#5a37c8;stroke-width:3;fill:none;marker-end:url(#arrow)}.green{stroke:#208264;stroke-width:3;fill:none;marker-end:url(#arrowGreen)}.line{stroke:#9d8bb6;stroke-width:1.5;stroke-dasharray:6 5;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1040" height="620" rx="22"/>
+  <text class="title" x="34" y="45">StudyPrep · client, API, data, and AI boundaries</text>
+
+  <rect class="box client" x="40" y="105" width="300" height="360"/>
+  <text class="head" x="64" y="140">Expo / React Native client</text>
+  <text class="text" x="64" y="180">• Notes, quizzes, flashcards</text>
+  <text class="text" x="64" y="210">• Read document/picture text here</text>
+  <text class="text" x="64" y="240">• Highlighted passage selector</text>
+  <text class="text" x="64" y="270">• Explicit per-request consent</text>
+  <text class="text" x="64" y="300">• Review/edit AI quiz before save</text>
+  <rect x="64" y="335" width="250" height="80" rx="12" fill="#fff" stroke="#cdbce6"/>
+  <text class="small" x="80" y="365">AsyncStorage (local/offline)</text>
+  <text class="small" x="80" y="390">Images/PDFs stay on device</text>
+
+  <rect class="box api" x="405" y="105" width="275" height="360"/>
+  <text class="head" x="430" y="140">Node / Express API</text>
+  <text class="text" x="430" y="180">• JWT auth + owner checks</text>
+  <text class="text" x="430" y="210">• Zod input/output validation</text>
+  <text class="text" x="430" y="240">• Rate limits + CORS + Helmet</text>
+  <text class="text" x="430" y="270">• CRUD /api/materials</text>
+  <text class="text" x="430" y="300">• POST /api/ai/quiz</text>
+  <rect x="430" y="335" width="225" height="80" rx="12" fill="#fff" stroke="#bfd9dd"/>
+  <text class="small" x="446" y="365">GEMINI_API_KEY server-side</text>
+  <text class="small" x="446" y="390">Request bodies not logged</text>
+
+  <rect class="box db" x="745" y="115" width="250" height="145"/>
+  <text class="head" x="770" y="150">MongoDB</text>
+  <text class="text" x="770" y="184">Users + password hashes</text>
+  <text class="text" x="770" y="210">Owner-scoped materials CRUD</text>
+  <text class="small" x="770" y="238">Local Docker volume</text>
+
+  <rect class="box provider" x="745" y="330" width="250" height="150"/>
+  <text class="head" x="770" y="365">Google Gemini API</text>
+  <text class="text" x="770" y="400">gemini-3.8-flash</text>
+  <text class="text" x="770" y="426">Structured quiz JSON</text>
+  <text class="small" x="770" y="454">Selected text only · 18+ pro</text>
+
+  <path class="arrow" d="M340 185 H402"/>
+  <text class="small" x="346" y="173">auth / materials</text>
+  <path class="arrow" d="M405 230 H343"/>
+  <text class="small" x="348" y="250">records / errors</text>
+  <path class="arrow" d="M680 180 H742"/>
+  <text class="small" x="688" y="167">CRUD</text>
+  <path class="arrow" d="M745 215 H683"/>
+  <text class="small" x="688" y="236">owned data</text>
+  <path class="green" d="M680 305 C710 305 710 406 742 406"/>
+  <text class="small" x="683" y="345">confirmed text</text>
+  <path class="green" d="M745 444 C712 444 714 360 680 360"/>
+  <text class="small" x="685" y="468">validated JSON</text>
+
+  <rect x="40" y="520" width="955" height="62" rx="14" fill="#fff" stroke="#e5ddec"/>
+  <text class="text" x="65" y="548">Offline: add text by hand, make your own quiz, and use simple study suggestions.</text>
+  <text class="small" x="65" y="570">Source files are not uploaded. AI quiz questions are saved only after the user checks and saves them.</text>
+</svg>

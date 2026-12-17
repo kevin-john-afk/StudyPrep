@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="860" viewBox="0 0 1080 860" role="img" aria-labelledby="title desc">
+  <title id="title">StudyPrep four complete user flows</title>
+  <desc id="desc">Four horizontal flows: local document import, cloud CRUD and practice, consent-gated AI quiz generation, and invite-only friendships with manually marked built-in lesson progress.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6944ca"/></marker>
+    <style>
+      .bg{fill:#faf8fd}.head{font:700 25px system-ui,sans-serif;fill:#26163e}.lane{fill:#fff;stroke:#e1d9eb;stroke-width:1.5;rx:18}.num{font:700 15px system-ui,sans-serif;fill:#fff}.label{font:700 14px system-ui,sans-serif;fill:#38264f}.small{font:12px system-ui,sans-serif;fill:#665979}.step{fill:#f3edfd;stroke:#bfa9e1;stroke-width:1.5;rx:12}.guard{fill:#fff6e9;stroke:#dca95c;stroke-width:1.5;rx:12}.result{fill:#eef8f2;stroke:#80bb9e;stroke-width:1.5;rx:12}.arrow{stroke:#6944ca;stroke-width:2.6;fill:none;marker-end:url(#arrow)}.titlebar{fill:#5b37c8}
+    </style>
+  </defs>
+  <rect class="bg" width="1080" height="860" rx="22"/>
+  <text class="head" x="38" y="48">StudyPrep · end-to-end user flows</text>
+  <rect class="lane" x="28" y="78" width="1024" height="170"/>
+  <circle class="titlebar" cx="57" cy="108" r="17"/><text class="num" x="52" y="113">1</text>
+  <text class="label" x="86" y="113">Import and study locally</text>
+  <rect class="step" x="58" y="140" width="180" height="70"/><text class="label" x="75" y="168">Pick file</text><text class="small" x="75" y="190">PDF / Office / image</text>
+  <path class="arrow" d="M238 175 H278"/>
+  <rect class="step" x="280" y="140" width="190" height="70"/><text class="label" x="297" y="168">Read text on device</text><text class="small" x="297" y="190">Original file stays here</text>
+  <path class="arrow" d="M470 175 H510"/>
+  <rect class="step" x="512" y="140" width="185" height="70"/><text class="label" x="529" y="168">Check the text</text><text class="small" x="529" y="190">Fix any mistakes</text>
+  <path class="arrow" d="M697 175 H737"/>
+  <rect class="result" x="739" y="140" width="260" height="70"/><text class="label" x="756" y="168">Save + practice</text><text class="small" x="756" y="190">Notes / cards / quiz</text>
+
+  <rect class="lane" x="28" y="265" width="1024" height="170"/>
+  <circle class="titlebar" cx="57" cy="295" r="17"/><text class="num" x="52" y="300">2</text>
+  <text class="label" x="86" y="300">Create, save, and study materials</text>
+  <rect class="step" x="58" y="327" width="180" height="70"/><text class="label" x="75" y="355">Create material</text><text class="small" x="75" y="377">Validate fields</text>
+  <path class="arrow" d="M238 362 H278"/>
+  <rect class="guard" x="280" y="327" width="190" height="70"/><text class="label" x="297" y="355">Save on this device</text><text class="small" x="297" y="377">Works without internet</text>
+  <path class="arrow" d="M470 362 H510"/>
+  <rect class="step" x="512" y="327" width="185" height="70"/><text class="label" x="529" y="355">Keep an online copy</text><text class="small" x="529" y="377">Connect an account</text>
+  <path class="arrow" d="M697 362 H737"/>
+  <rect class="result" x="739" y="327" width="260" height="70"/><text class="label" x="756" y="355">Study / rename / delete</text><text class="small" x="756" y="377">Your materials, your choice</text>
+
+  <rect class="lane" x="28" y="452" width="1024" height="205"/>
+  <circle class="titlebar" cx="57" cy="482" r="17"/><text class="num" x="52" y="487">3</text>
+  <text class="label" x="86" y="487">Adult professional AI quiz — explicit text selection and consent</text>
+  <rect class="step" x="58" y="520" width="160" height="76"/><text class="label" x="75" y="548">Open saved note</text><text class="small" x="75" y="572">No auto-selection</text>
+  <path class="arrow" d="M218 558 H249"/>
+  <rect class="step" x="251" y="520" width="176" height="76"/><text class="label" x="268" y="548">Highlight text</text><text class="small" x="268" y="572">Confirm exact passage</text>
+  <path class="arrow" d="M427 558 H458"/>
+  <rect class="guard" x="460" y="520" width="195" height="76"/><text class="label" x="477" y="548">18+ professional</text><text class="small" x="477" y="572">Free-tier consent</text>
+  <path class="arrow" d="M655 558 H686"/>
+  <rect class="step" x="688" y="520" width="145" height="76"/><text class="label" x="705" y="548">Gemini quiz</text><text class="small" x="705" y="572">Text only</text>
+  <path class="arrow" d="M833 558 H864"/>
+  <rect class="result" x="866" y="520" width="150" height="76"/><text class="label" x="881" y="548">Check + save</text><text class="small" x="881" y="572">Edit suggestions</text>
+  <text class="small" x="58" y="628">If Gemini is unavailable: type text yourself or use simple study suggestions made on this device.</text>
+
+  <rect class="lane" x="28" y="674" width="1024" height="162"/>
+  <circle class="titlebar" cx="57" cy="704" r="17"/><text class="num" x="52" y="709">4</text>
+  <text class="label" x="86" y="709">Invite, accept, and share only limited progress</text>
+  <rect class="step" x="58" y="736" width="170" height="68"/><text class="label" x="74" y="763">Share invite code</text><text class="small" x="74" y="786">Private; no email search</text>
+  <path class="arrow" d="M228 770 H253"/>
+  <rect class="step" x="255" y="736" width="175" height="68"/><text class="label" x="271" y="763">Send request</text><text class="small" x="271" y="786">Name/date for review</text>
+  <path class="arrow" d="M430 770 H455"/>
+  <rect class="guard" x="457" y="736" width="168" height="68"/><text class="label" x="473" y="763">Explicit acceptance</text><text class="small" x="473" y="786">Recipient approves</text>
+  <path class="arrow" d="M625 770 H650"/>
+  <rect class="step" x="652" y="736" width="170" height="68"/><text class="label" x="668" y="763">Mark after summary</text><text class="small" x="668" y="786">Built-in lesson only</text>
+  <path class="arrow" d="M822 770 H847"/>
+  <rect class="result" x="849" y="736" width="165" height="68"/><text class="label" x="865" y="763">Friend profile</text><text class="small" x="865" y="786">Name / picture / lessons</text>
+  <text class="small" x="58" y="824">Email, materials/notes, and quiz answers stay private; pending requests reveal no picture or progress.</text>
+</svg>

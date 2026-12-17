@@ -1,0 +1,68 @@
+{
+  "name": "studyprep",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "prestart": "npm run prepare:web-assets",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "preweb": "npm run prepare:web-assets",
+    "export": "expo export",
+    "preexport": "npm run prepare:web-assets",
+    "export:web": "npm run prepare:web-assets && expo export --platform web && node scripts/postprocess-pwa.cjs",
+    "prepare:pdf-assets": "node scripts/prepare-pdf-assets.cjs",
+    "prepare:ocr-assets": "node scripts/prepare-ocr-assets.cjs",
+    "prepare:web-assets": "npm run prepare:pdf-assets && npm run prepare:ocr-assets",
+    "test:learning-drafts": "node --test scripts/test-learning-drafts.cjs",
+    "test:material-quiz": "node --test scripts/test-material-quiz.cjs",
+    "test:my-materials-field": "node --test scripts/test-my-materials-field-props.cjs",
+    "test:resilient-screens": "node --test scripts/test-resilient-screens.cjs",
+    "test:home-social": "node --test scripts/test-home-social.cjs",
+    "test:about": "node --test scripts/test-about-developers.cjs",
+    "test:desktop": "node --test scripts/test-desktop-layout.cjs",
+    "test:daily-challenge": "node --test scripts/test-daily-challenge.cjs",
+    "postinstall": "patch-package"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~5.0.4",
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@tesseract.js-data/eng": "1.0.0",
+    "@vercel/analytics": "^2.0.1",
+    "base64-js": "1.5.1",
+    "expo": "~53.0.0",
+    "expo-audio": "~0.4.9",
+    "expo-document-picker": "~13.1.6",
+    "expo-file-system": "~18.1.11",
+    "expo-image-manipulator": "~13.1.7",
+    "expo-navigation-bar": "~4.2.8",
+    "expo-pdf-text-extract": "1.1.0",
+    "expo-status-bar": "~2.2.3",
+    "expo-text-extractor": "2.0.0",
+    "expo-updates": "~0.28.18",
+    "fflate": "0.8.3",
+    "lucide-react-native": "^1.85.0",
+    "pdfjs-dist": "5.4.394",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.6",
+    "react-native-svg": "15.11.2",
+    "react-native-web": "^0.20.0",
+    "tesseract.js": "7.0.0"
+  },
+  "overrides": {
+    "@expo/metro-config": {
+      "postcss": "8.5.33"
+    },
+    "image-size": "2.0.3"
+  },
+  "devDependencies": {
+    "@babel/plugin-transform-class-static-block": "7.29.14",
+    "patch-package": "^8.0.1"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
